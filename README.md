@@ -26,22 +26,6 @@
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
-## 📊 GitHub Stats
-
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="160"
-    src="https://github-readme-stats.vercel.app/api?username=matheusFredericods&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      alt="GitHub Stats" 
-      height="160"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusFredericods&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-</p>
-          
+    
           
           
